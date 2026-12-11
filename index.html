@@ -20,6 +20,9 @@ h1{font-size:32px;margin:32px 0 6px}h2{margin-top:36px;font-size:22px}
 .notice{border:1px solid #f2a93b;border-right:5px solid #f2a93b;background:#fff8ec;border-radius:8px;padding:12px 16px;margin:24px 0}
 .btn{display:inline-block;background:#1a7f37;color:#fff;font-size:20px;font-weight:bold;padding:14px 34px;border-radius:10px;text-decoration:none;margin:12px 0}
 .btn:hover{background:#176b30}
+.btns{display:flex;flex-wrap:wrap;gap:0 14px}
+video{width:100%;height:auto;aspect-ratio:32/17;border-radius:10px;background:#000}
+html{scroll-behavior:smooth}
 ol li,ul li{margin-bottom:8px}.en{direction:ltr;text-align:left;border-top:1px solid #ddd;margin-top:44px;padding-top:20px;color:#444}
 code{background:#f3f4f6;padding:2px 6px;border-radius:4px}
 </style>
@@ -33,7 +36,13 @@ code{background:#f3f4f6;padding:2px 6px;border-radius:4px}
 <div class="notice"><b>تنبيه مهم:</b> هذا البرنامج مخصص حصراً للمحتوى الديني الإسلامي والتوعوي، لخدمة المجتمع والأمة الإسلامية.
 أي استخدام آخر يتحمّل مسؤوليته المستخدم وحده، وقد يعرّضه للمساءلة.</div>
 
-<p><a class="btn" href="https://apps.microsoft.com/detail/9NSRKCKF6WMD">تحميل من متجر مايكروسوفت (مجاناً)</a></p>
+<p class="btns"><a class="btn" href="https://apps.microsoft.com/detail/9NSRKCKF6WMD">تحميل من متجر مايكروسوفت (مجاناً)</a>
+<a class="btn" href="#video" onclick="document.getElementById('tutorial').play()">▶ فيديو شرح الاستخدام</a></p>
+
+<h2 id="video">فيديو شرح الاستخدام</h2>
+<video id="tutorial" controls playsinline preload="none" poster="tutorial.jpg">
+<source src="tutorial.mp4" type="video/mp4">
+</video>
 
 <h2>ماذا يفعل البرنامج؟</h2>
 <ul>
